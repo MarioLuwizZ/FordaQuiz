@@ -1,0 +1,130 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.fordaquiz.app"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\Users\sarmi\Downloads\FordaQuiz_V4_Fixed (1)\FordaQuiz_fixed\app\src\main\AndroidManifest.xml:5:5-67
+11-->C:\Users\sarmi\Downloads\FordaQuiz_V4_Fixed (1)\FordaQuiz_fixed\app\src\main\AndroidManifest.xml:5:22-64
+12
+13    <permission
+13-->[androidx.core:core:1.9.0] C:\Users\sarmi\.gradle\caches\transforms-3\a309491863f1cad1388d82071cb60f8c\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+14        android:name="com.fordaquiz.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+14-->[androidx.core:core:1.9.0] C:\Users\sarmi\.gradle\caches\transforms-3\a309491863f1cad1388d82071cb60f8c\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+15        android:protectionLevel="signature" />
+15-->[androidx.core:core:1.9.0] C:\Users\sarmi\.gradle\caches\transforms-3\a309491863f1cad1388d82071cb60f8c\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+16
+17    <uses-permission android:name="com.fordaquiz.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+17-->[androidx.core:core:1.9.0] C:\Users\sarmi\.gradle\caches\transforms-3\a309491863f1cad1388d82071cb60f8c\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+17-->[androidx.core:core:1.9.0] C:\Users\sarmi\.gradle\caches\transforms-3\a309491863f1cad1388d82071cb60f8c\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+18
+19    <application
+19-->C:\Users\sarmi\Downloads\FordaQuiz_V4_Fixed (1)\FordaQuiz_fixed\app\src\main\AndroidManifest.xml:7:5-33:19
+20        android:allowBackup="true"
+20-->C:\Users\sarmi\Downloads\FordaQuiz_V4_Fixed (1)\FordaQuiz_fixed\app\src\main\AndroidManifest.xml:8:9-35
+21        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+21-->[androidx.core:core:1.9.0] C:\Users\sarmi\.gradle\caches\transforms-3\a309491863f1cad1388d82071cb60f8c\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+22        android:debuggable="true"
+23        android:extractNativeLibs="false"
+24        android:icon="@mipmap/ic_launcher"
+24-->C:\Users\sarmi\Downloads\FordaQuiz_V4_Fixed (1)\FordaQuiz_fixed\app\src\main\AndroidManifest.xml:9:9-43
+25        android:label="@string/app_name"
+25-->C:\Users\sarmi\Downloads\FordaQuiz_V4_Fixed (1)\FordaQuiz_fixed\app\src\main\AndroidManifest.xml:10:9-41
+26        android:roundIcon="@mipmap/ic_launcher_round"
+26-->C:\Users\sarmi\Downloads\FordaQuiz_V4_Fixed (1)\FordaQuiz_fixed\app\src\main\AndroidManifest.xml:11:9-54
+27        android:supportsRtl="true"
+27-->C:\Users\sarmi\Downloads\FordaQuiz_V4_Fixed (1)\FordaQuiz_fixed\app\src\main\AndroidManifest.xml:12:9-35
+28        android:testOnly="true"
+29        android:theme="@style/Theme.FordaQuiz" >
+29-->C:\Users\sarmi\Downloads\FordaQuiz_V4_Fixed (1)\FordaQuiz_fixed\app\src\main\AndroidManifest.xml:13:9-47
+30        <activity
+30-->C:\Users\sarmi\Downloads\FordaQuiz_V4_Fixed (1)\FordaQuiz_fixed\app\src\main\AndroidManifest.xml:15:9-23:20
+31            android:name="com.fordaquiz.app.activities.SplashActivity"
+31-->C:\Users\sarmi\Downloads\FordaQuiz_V4_Fixed (1)\FordaQuiz_fixed\app\src\main\AndroidManifest.xml:16:13-54
+32            android:exported="true"
+32-->C:\Users\sarmi\Downloads\FordaQuiz_V4_Fixed (1)\FordaQuiz_fixed\app\src\main\AndroidManifest.xml:17:13-36
+33            android:theme="@style/Theme.FordaQuiz.Splash" >
+33-->C:\Users\sarmi\Downloads\FordaQuiz_V4_Fixed (1)\FordaQuiz_fixed\app\src\main\AndroidManifest.xml:18:13-58
+34            <intent-filter>
+34-->C:\Users\sarmi\Downloads\FordaQuiz_V4_Fixed (1)\FordaQuiz_fixed\app\src\main\AndroidManifest.xml:19:13-22:29
+35                <action android:name="android.intent.action.MAIN" />
+35-->C:\Users\sarmi\Downloads\FordaQuiz_V4_Fixed (1)\FordaQuiz_fixed\app\src\main\AndroidManifest.xml:20:17-69
+35-->C:\Users\sarmi\Downloads\FordaQuiz_V4_Fixed (1)\FordaQuiz_fixed\app\src\main\AndroidManifest.xml:20:25-66
+36
+37                <category android:name="android.intent.category.LAUNCHER" />
+37-->C:\Users\sarmi\Downloads\FordaQuiz_V4_Fixed (1)\FordaQuiz_fixed\app\src\main\AndroidManifest.xml:21:17-77
+37-->C:\Users\sarmi\Downloads\FordaQuiz_V4_Fixed (1)\FordaQuiz_fixed\app\src\main\AndroidManifest.xml:21:27-74
+38            </intent-filter>
+39        </activity>
+40        <activity
+40-->C:\Users\sarmi\Downloads\FordaQuiz_V4_Fixed (1)\FordaQuiz_fixed\app\src\main\AndroidManifest.xml:25:9-86
+41            android:name="com.fordaquiz.app.activities.LoginActivity"
+41-->C:\Users\sarmi\Downloads\FordaQuiz_V4_Fixed (1)\FordaQuiz_fixed\app\src\main\AndroidManifest.xml:25:19-59
+42            android:exported="false" />
+42-->C:\Users\sarmi\Downloads\FordaQuiz_V4_Fixed (1)\FordaQuiz_fixed\app\src\main\AndroidManifest.xml:25:60-84
+43        <activity
+43-->C:\Users\sarmi\Downloads\FordaQuiz_V4_Fixed (1)\FordaQuiz_fixed\app\src\main\AndroidManifest.xml:26:9-89
+44            android:name="com.fordaquiz.app.activities.RegisterActivity"
+44-->C:\Users\sarmi\Downloads\FordaQuiz_V4_Fixed (1)\FordaQuiz_fixed\app\src\main\AndroidManifest.xml:26:19-62
+45            android:exported="false" />
+45-->C:\Users\sarmi\Downloads\FordaQuiz_V4_Fixed (1)\FordaQuiz_fixed\app\src\main\AndroidManifest.xml:26:63-87
+46        <activity
+46-->C:\Users\sarmi\Downloads\FordaQuiz_V4_Fixed (1)\FordaQuiz_fixed\app\src\main\AndroidManifest.xml:27:9-85
+47            android:name="com.fordaquiz.app.activities.MainActivity"
+47-->C:\Users\sarmi\Downloads\FordaQuiz_V4_Fixed (1)\FordaQuiz_fixed\app\src\main\AndroidManifest.xml:27:19-58
+48            android:exported="false" />
+48-->C:\Users\sarmi\Downloads\FordaQuiz_V4_Fixed (1)\FordaQuiz_fixed\app\src\main\AndroidManifest.xml:27:59-83
+49        <activity
+49-->C:\Users\sarmi\Downloads\FordaQuiz_V4_Fixed (1)\FordaQuiz_fixed\app\src\main\AndroidManifest.xml:28:9-89
+50            android:name="com.fordaquiz.app.activities.QuizListActivity"
+50-->C:\Users\sarmi\Downloads\FordaQuiz_V4_Fixed (1)\FordaQuiz_fixed\app\src\main\AndroidManifest.xml:28:19-62
+51            android:exported="false" />
+51-->C:\Users\sarmi\Downloads\FordaQuiz_V4_Fixed (1)\FordaQuiz_fixed\app\src\main\AndroidManifest.xml:28:63-87
+52        <activity
+52-->C:\Users\sarmi\Downloads\FordaQuiz_V4_Fixed (1)\FordaQuiz_fixed\app\src\main\AndroidManifest.xml:29:9-85
+53            android:name="com.fordaquiz.app.activities.QuizActivity"
+53-->C:\Users\sarmi\Downloads\FordaQuiz_V4_Fixed (1)\FordaQuiz_fixed\app\src\main\AndroidManifest.xml:29:19-58
+54            android:exported="false" />
+54-->C:\Users\sarmi\Downloads\FordaQuiz_V4_Fixed (1)\FordaQuiz_fixed\app\src\main\AndroidManifest.xml:29:59-83
+55        <activity
+55-->C:\Users\sarmi\Downloads\FordaQuiz_V4_Fixed (1)\FordaQuiz_fixed\app\src\main\AndroidManifest.xml:30:9-87
+56            android:name="com.fordaquiz.app.activities.ResultActivity"
+56-->C:\Users\sarmi\Downloads\FordaQuiz_V4_Fixed (1)\FordaQuiz_fixed\app\src\main\AndroidManifest.xml:30:19-60
+57            android:exported="false" />
+57-->C:\Users\sarmi\Downloads\FordaQuiz_V4_Fixed (1)\FordaQuiz_fixed\app\src\main\AndroidManifest.xml:30:61-85
+58        <activity
+58-->C:\Users\sarmi\Downloads\FordaQuiz_V4_Fixed (1)\FordaQuiz_fixed\app\src\main\AndroidManifest.xml:31:9-88
+59            android:name="com.fordaquiz.app.activities.HistoryActivity"
+59-->C:\Users\sarmi\Downloads\FordaQuiz_V4_Fixed (1)\FordaQuiz_fixed\app\src\main\AndroidManifest.xml:31:19-61
+60            android:exported="false" />
+60-->C:\Users\sarmi\Downloads\FordaQuiz_V4_Fixed (1)\FordaQuiz_fixed\app\src\main\AndroidManifest.xml:31:62-86
+61
+62        <provider
+62-->[androidx.emoji2:emoji2:1.2.0] C:\Users\sarmi\.gradle\caches\transforms-3\70145bbbde0c2efc56f871bf5a5b1060\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+63            android:name="androidx.startup.InitializationProvider"
+63-->[androidx.emoji2:emoji2:1.2.0] C:\Users\sarmi\.gradle\caches\transforms-3\70145bbbde0c2efc56f871bf5a5b1060\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+64            android:authorities="com.fordaquiz.app.androidx-startup"
+64-->[androidx.emoji2:emoji2:1.2.0] C:\Users\sarmi\.gradle\caches\transforms-3\70145bbbde0c2efc56f871bf5a5b1060\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+65            android:exported="false" >
+65-->[androidx.emoji2:emoji2:1.2.0] C:\Users\sarmi\.gradle\caches\transforms-3\70145bbbde0c2efc56f871bf5a5b1060\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+66            <meta-data
+66-->[androidx.emoji2:emoji2:1.2.0] C:\Users\sarmi\.gradle\caches\transforms-3\70145bbbde0c2efc56f871bf5a5b1060\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+67                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+67-->[androidx.emoji2:emoji2:1.2.0] C:\Users\sarmi\.gradle\caches\transforms-3\70145bbbde0c2efc56f871bf5a5b1060\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+68                android:value="androidx.startup" />
+68-->[androidx.emoji2:emoji2:1.2.0] C:\Users\sarmi\.gradle\caches\transforms-3\70145bbbde0c2efc56f871bf5a5b1060\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+69            <meta-data
+69-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\sarmi\.gradle\caches\transforms-3\0c97545945a2f609e9103ca2ef476be4\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:31:13-33:52
+70                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+70-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\sarmi\.gradle\caches\transforms-3\0c97545945a2f609e9103ca2ef476be4\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:32:17-78
+71                android:value="androidx.startup" />
+71-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\sarmi\.gradle\caches\transforms-3\0c97545945a2f609e9103ca2ef476be4\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:33:17-49
+72        </provider>
+73    </application>
+74
+75</manifest>

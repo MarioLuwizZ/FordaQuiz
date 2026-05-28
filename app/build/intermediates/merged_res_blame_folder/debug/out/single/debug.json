@@ -1,0 +1,98 @@
+[
+    {
+        "merged": "com.fordaquiz.app-merged_res-29:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.fordaquiz.app-main-31:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.fordaquiz.app-merged_res-29:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.fordaquiz.app-main-31:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.fordaquiz.app-merged_res-29:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.fordaquiz.app-main-31:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.fordaquiz.app-merged_res-29:/layout_activity_main.xml.flat",
+        "source": "com.fordaquiz.app-main-31:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.fordaquiz.app-merged_res-29:/layout_item_quiz.xml.flat",
+        "source": "com.fordaquiz.app-main-31:/layout/item_quiz.xml"
+    },
+    {
+        "merged": "com.fordaquiz.app-merged_res-29:/layout_activity_quiz.xml.flat",
+        "source": "com.fordaquiz.app-main-31:/layout/activity_quiz.xml"
+    },
+    {
+        "merged": "com.fordaquiz.app-merged_res-29:/layout_activity_register.xml.flat",
+        "source": "com.fordaquiz.app-main-31:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.fordaquiz.app-merged_res-29:/layout_activity_quiz_list.xml.flat",
+        "source": "com.fordaquiz.app-main-31:/layout/activity_quiz_list.xml"
+    },
+    {
+        "merged": "com.fordaquiz.app-merged_res-29:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.fordaquiz.app-main-31:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.fordaquiz.app-merged_res-29:/layout_activity_result.xml.flat",
+        "source": "com.fordaquiz.app-main-31:/layout/activity_result.xml"
+    },
+    {
+        "merged": "com.fordaquiz.app-merged_res-29:/layout_item_history.xml.flat",
+        "source": "com.fordaquiz.app-main-31:/layout/item_history.xml"
+    },
+    {
+        "merged": "com.fordaquiz.app-merged_res-29:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.fordaquiz.app-main-31:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.fordaquiz.app-merged_res-29:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.fordaquiz.app-main-31:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.fordaquiz.app-merged_res-29:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.fordaquiz.app-main-31:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.fordaquiz.app-merged_res-29:/layout_activity_history.xml.flat",
+        "source": "com.fordaquiz.app-main-31:/layout/activity_history.xml"
+    },
+    {
+        "merged": "com.fordaquiz.app-merged_res-29:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.fordaquiz.app-main-31:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.fordaquiz.app-merged_res-29:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.fordaquiz.app-main-31:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.fordaquiz.app-merged_res-29:/layout_activity_login.xml.flat",
+        "source": "com.fordaquiz.app-main-31:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.fordaquiz.app-merged_res-29:/layout_item_subject.xml.flat",
+        "source": "com.fordaquiz.app-main-31:/layout/item_subject.xml"
+    },
+    {
+        "merged": "com.fordaquiz.app-merged_res-29:/layout_activity_splash.xml.flat",
+        "source": "com.fordaquiz.app-main-31:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.fordaquiz.app-merged_res-29:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.fordaquiz.app-main-31:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.fordaquiz.app-merged_res-29:/menu_main_menu.xml.flat",
+        "source": "com.fordaquiz.app-main-31:/menu/main_menu.xml"
+    },
+    {
+        "merged": "com.fordaquiz.app-merged_res-29:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.fordaquiz.app-main-31:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.fordaquiz.app-merged_res-29:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.fordaquiz.app-main-31:/mipmap-mdpi/ic_launcher_round.png"
+    }
+]
